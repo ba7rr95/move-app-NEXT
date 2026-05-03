@@ -1,0 +1,13 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/": "pages/index.js",
+  "/api/movies": "pages/api/movies.js",
+  "/movies": "pages/movies.js",
+  "/api/me/collection": "pages/api/me/collection.js",
+  "/favorites": "pages/favorites.js",
+  "/add-movie": "pages/add-movie.js",
+  "/watchlist": "pages/watchlist.js",
+  "/login": "pages/login.js"
+}
